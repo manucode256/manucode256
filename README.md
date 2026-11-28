@@ -12,7 +12,7 @@
 - 🌱 I’m currently learning **React, TypeScript & Next.js**
 - 💬 Ask me about **HTML, CSS, JavaScript, Responsive Design**
 - 📍 Location: **Dushanbe, Tajikistan**
-- 📫 How to reach me: **email-и худро инҷо нависед**
+- 📫 How to reach me: **manucode256@gmail.com**
 
 ---
 
