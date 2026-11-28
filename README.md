@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Manuchehr Mirzonazarzoda 👋</h1>
+<h3 align="center">Passionate Frontend Developer</h3>
 
-<!--
-**manucode256/manucode256** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,git,github" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 I’m currently working on **Frontend projects & modern UI/UX**
+- 🌱 I’m currently learning **React, TypeScript & Next.js**
+- 💬 Ask me about **HTML, CSS, JavaScript, Responsive Design**
+- 📍 Location: **Dushanbe, Tajikistan**
+- 📫 How to reach me: **email-и худро инҷо нависед**
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=manucode256&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manucode256&layout=compact&theme=tokyonight" height="165" />
+</p>
